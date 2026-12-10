@@ -1,0 +1,15 @@
+<svg viewBox="0 0 430 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="procormorant">
+  <title>procormorant — woordmerk</title>
+  <!-- Wordmark lockup: origami cormorant + the name in Cormorant serif.
+       Use where a single lockup image is needed (e.g. documents, slides);
+       the website header composes the same lockup in HTML. -->
+  <g>
+    <polygon points="86,20 92,28 104,33 90,39 84,37 78,25" fill="#075571"/>
+    <polygon points="78,25 84,38 82,52 74,60 66,58 72,42" fill="#297C97"/>
+    <polygon points="66,58 74,60 82,64 80,72 64,80 44,80 30,74 28,64 48,60" fill="#075571"/>
+    <polygon points="28,64 30,74 10,88" fill="#297C97"/>
+    <polygon points="48,62 72,62 58,74" fill="#16202A"/>
+    <circle cx="88" cy="28" r="1.6" fill="#C08A2D"/>
+  </g>
+  <text x="132" y="74" font-family="Cormorant, Georgia, serif" font-size="46" font-weight="700" fill="#16202A" letter-spacing="0.5">procormorant</text>
+</svg>

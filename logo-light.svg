@@ -1,0 +1,19 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Procormorant — origami-aalscholver">
+  <title>Procormorant logo (light)</title>
+  <!-- Light variant of the origami cormorant, for dark backgrounds.
+       Same geometry as logo.svg; facets recolored for contrast on ink #16202A:
+       white #FFFFFF, light teal #C0D4DF, mid teal #297C97 (wing),
+       warm amber eye #C08A2D (sparing accent). Eye unchanged: cx 88, cy 28, r 1.6. -->
+  <!-- Head + long pointed beak -->
+  <polygon points="86,20 92,28 104,33 90,39 84,37 78,25" fill="#FFFFFF"/>
+  <!-- Neck -->
+  <polygon points="78,25 84,38 82,52 74,60 66,58 72,42" fill="#C0D4DF"/>
+  <!-- Body -->
+  <polygon points="66,58 74,60 82,64 80,72 64,80 44,80 30,74 28,64 48,60" fill="#FFFFFF"/>
+  <!-- Tail -->
+  <polygon points="28,64 30,74 10,88" fill="#C0D4DF"/>
+  <!-- Wing -->
+  <polygon points="48,62 72,62 58,74" fill="#297C97"/>
+  <!-- Eye -->
+  <circle cx="88" cy="28" r="1.6" fill="#C08A2D"/>
+</svg>

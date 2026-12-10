@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('procormorant-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* geen opslag: standaard licht */ }
+    })();
+  </script>
+  <title data-i18n="meta.title.services">Diensten — Procormorant</title>
+  <meta name="description" content="Diensten van Procormorant — de brug tussen business en IT: noden van de business vertalen naar werkende oplossingen.">
+  <meta property="og:title" content="Diensten — Procormorant">
+  <meta property="og:description" content="Diensten van Procormorant — de brug tussen business en IT: noden van de business vertalen naar werkende oplossingen.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.procormorant.be/services.html">
+  <meta property="og:image" content="https://www.procormorant.be/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Procormorant — origami-aalscholver">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Ga naar de inhoud</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo-dark" src="logo.svg" alt="" width="64" height="64">
+        <img class="brand-logo-light" src="logo-light.svg" alt="" width="64" height="64">
+        <span class="brand-name">procormorant</span>
+      </a>
+      <nav class="site-nav" aria-label="Hoofdnavigatie">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li class="nav-parent is-active">
+            <button type="button" class="nav-parent-btn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.about">Over</button>
+            <ul class="nav-sub">
+              <li><a href="cv.html" data-i18n="nav.cv">CV</a></li>
+              <li><a href="services.html" aria-current="page" data-i18n="nav.services">Diensten</a></li>
+            </ul>
+          </li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projecten</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Taal / Language">
+          <button type="button" data-lang="nl" aria-pressed="true" data-i18n-aria="lang.nl" aria-label="Taal: Nederlands">NL</button>
+          <button type="button" data-lang="en" aria-pressed="false" data-i18n-aria="lang.en" aria-label="Taal: Engels">EN</button>
+        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Donkere modus inschakelen">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="services.eyebrow">Diensten</p>
+        <h1 class="page-title" data-i18n="services.title">Wat Procormorant doet</h1>
+        <p class="lede" data-i18n="services.statement">De brug tussen business en IT.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <p class="now-text" data-i18n="services.text">Procormorant vertaalt noden van de business naar werkende oplossingen — en omgekeerd. Het analyseert processen, schrijft ze helder uit en begeleidt ze tot een applicatie die mensen graag gebruiken.</p>
+        <div class="cta-row">
+          <a class="big-link" href="projects.html"><span data-i18n="services.cta.projects">Bekijk het project</span> →</a>
+          <a class="big-link" href="contact.html"><span data-i18n="services.cta.contact">Neem contact op</span> →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">
+        <img src="logo-light.svg" alt="" width="44" height="44">
+        procormorant
+      </span>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="cv.html" data-i18n="nav.cv">CV</a>
+        <a href="projects.html" data-i18n="nav.projects">Projecten</a>
+        <a href="services.html" data-i18n="nav.services">Diensten</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <p class="footer-note"><span data-i18n="footer.copy">© 2026 Procormorant. Alle rechten voorbehouden.</span></p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>

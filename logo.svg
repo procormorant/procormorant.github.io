@@ -1,0 +1,18 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Procormorant — origami-aalscholver">
+  <title>Procormorant logo</title>
+  <!-- Origami cormorant, profile facing right.
+       Facets: deep teal #075571, mid teal #297C97, ink #16202A,
+       warm amber eye #C08A2D (sparing accent). -->
+  <!-- Head + long pointed beak -->
+  <polygon points="86,20 92,28 104,33 90,39 84,37 78,25" fill="#075571"/>
+  <!-- Neck -->
+  <polygon points="78,25 84,38 82,52 74,60 66,58 72,42" fill="#297C97"/>
+  <!-- Body -->
+  <polygon points="66,58 74,60 82,64 80,72 64,80 44,80 30,74 28,64 48,60" fill="#075571"/>
+  <!-- Tail -->
+  <polygon points="28,64 30,74 10,88" fill="#297C97"/>
+  <!-- Wing -->
+  <polygon points="48,62 72,62 58,74" fill="#16202A"/>
+  <!-- Eye -->
+  <circle cx="88" cy="28" r="1.6" fill="#C08A2D"/>
+</svg>

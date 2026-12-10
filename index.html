@@ -1,104 +1,176 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Procormorant - Blog & IT Reference</title>
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="cormorant-logo.svg" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('procormorant-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* geen opslag: standaard licht */ }
+    })();
+  </script>
+  <title data-i18n="meta.title.index">Procormorant — De brug tussen business en IT</title>
+  <meta name="description" content="Procormorant — de brug tussen business en IT: business analyse, functioneel ontwerp en projectmanagement.">
+  <meta property="og:title" content="Procormorant — De brug tussen business en IT">
+  <meta property="og:description" content="Procormorant — de brug tussen business en IT: business analyse, functioneel ontwerp en projectmanagement.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.procormorant.be/">
+  <meta property="og:image" content="https://www.procormorant.be/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Procormorant — origami-aalscholver">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
-                        <defs>
-                            <style>
-                                .body { fill: #075571; }
-                                .detail { fill: none; stroke: #075571; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-                            </style>
-                        </defs>
-                        <ellipse cx="60" cy="70" rx="16" ry="28" class="body"/>
-                        <path d="M 58 45 Q 55 35 58 25 Q 60 18 65 15" class="detail" stroke-width="5"/>
-                        <ellipse cx="68" cy="12" rx="6" ry="5" class="body"/>
-                        <path d="M 72 12 L 95 10" class="detail" stroke-width="3"/>
-                        <path d="M 72 13 L 93 14" class="detail" stroke-width="2" opacity="0.6"/>
-                        <circle cx="70" cy="10" r="1.5" class="body"/>
-                        <path d="M 55 60 Q 35 55 28 68 Q 25 75 35 80" class="body" opacity="0.85"/>
-                        <path d="M 50 62 Q 38 58 32 68" class="detail" opacity="0.6" stroke-width="1"/>
-                        <path d="M 48 68 Q 36 65 30 73" class="detail" opacity="0.6" stroke-width="1"/>
-                        <path d="M 50 95 L 42 110" class="detail" stroke-width="2.5"/>
-                        <path d="M 55 98 L 50 115" class="detail" stroke-width="2.5"/>
-                        <path d="M 60 98 L 60 116" class="detail" stroke-width="2.5"/>
-                        <line x1="55" y1="96" x2="52" y2="106" class="detail"/>
-                        <line x1="62" y1="97" x2="66" y2="107" class="detail"/>
-                        <path d="M 20 105 Q 60 108 100 105" class="detail" opacity="0.4" stroke-width="2"/>
-                    </svg>
-                    <span class="brand-name">Procormorant</span>
-                </div>
-                <nav class="nav">
-                    <a href="#home">Home</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="#contact">Contact</a>
-                </nav>
-            </div>
-        </div>
-    </header>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Ga naar de inhoud</a>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Procormorant</h1>
-                <p class="tagline">Professional • Core • More • Multitalent</p>
-                <p class="description">A collection of insights on IT consultancy, low-code solutions, productivity tools, coaching, and professional development.</p>
-                <div class="cta-buttons">
-                    <a href="blog.html" class="btn btn-primary">Read the Blog</a>
-                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-                </div>
-            </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo-dark" src="logo.svg" alt="" width="64" height="64">
+        <img class="brand-logo-light" src="logo-light.svg" alt="" width="64" height="64">
+        <span class="brand-name">procormorant</span>
+      </a>
+      <nav class="site-nav" aria-label="Hoofdnavigatie">
+        <ul>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li class="nav-parent">
+            <button type="button" class="nav-parent-btn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.about">Over</button>
+            <ul class="nav-sub">
+              <li><a href="cv.html" data-i18n="nav.cv">CV</a></li>
+              <li><a href="services.html" data-i18n="nav.services">Diensten</a></li>
+            </ul>
+          </li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projecten</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Taal / Language">
+          <button type="button" data-lang="nl" aria-pressed="true" data-i18n-aria="lang.nl" aria-label="Taal: Nederlands">NL</button>
+          <button type="button" data-lang="en" aria-pressed="false" data-i18n-aria="lang.en" aria-label="Taal: Engels">EN</button>
         </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Donkere modus inschakelen">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Opening: het merk Procormorant, met de aalscholver als groot grafisch element -->
+    <div class="opening">
+      <div class="wrap">
+        <div class="opening-grid">
+          <div>
+            <p class="eyebrow" data-i18n="home.eyebrow">Business &amp; IT</p>
+            <h1 class="person-name">procormorant</h1>
+            <p class="role-line" data-i18n="home.role">Business analyse · Functioneel ontwerp · Projectmanagement — in IT.</p>
+            <p class="lede" data-i18n="home.intro">Procormorant is de brug tussen business en IT. Problemen worden in de kern opgelost — geen rap-rap lapwerk — en het resultaat gaat verder dan het pure functionele: een applicatie moet niet alleen werken, ze moet ook fijn zijn om te gebruiken.</p>
+          </div>
+          <div class="hero-bird">
+            <img src="logo.svg" alt="Origami-aalscholver, het beeldmerk van Procormorant" width="380" height="380">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- De filosofie als dragend structuurelement -->
+    <section aria-labelledby="phil-title">
+      <div class="wrap">
+        <p class="eyebrow" id="phil-title" data-i18n="home.phil.eyebrow">De filosofie</p>
+        <p class="phil-intro" data-i18n="home.phil.intro">Procormorant is geen toeval. Elke lettergreep staat voor hoe Procormorant werkt.</p>
+        <div class="phil-list">
+          <div class="phil-item">
+            <span class="phil-num" aria-hidden="true">01</span>
+            <div class="phil-body">
+              <h2 class="phil-word">Pro</h2>
+              <p class="phil-text" data-i18n="home.phil.1.text">Positief en constructief. Procormorant zoekt naar wat wél kan, en bouwt daarop verder.</p>
+            </div>
+          </div>
+          <div class="phil-item">
+            <span class="phil-num" aria-hidden="true">02</span>
+            <div class="phil-body">
+              <h2 class="phil-word">Cor<span class="paren">(e)</span></h2>
+              <p class="phil-text" data-i18n="home.phil.2.text">Vragen en problemen in de kern oplossen. Geen rap-rap lapwerk, maar de oorzaak aanpakken.</p>
+            </div>
+          </div>
+          <div class="phil-item">
+            <span class="phil-num" aria-hidden="true">03</span>
+            <div class="phil-body">
+              <h2 class="phil-word">Mor<span class="paren">(e)</span></h2>
+              <p class="phil-text" data-i18n="home.phil.3.text">Verder gaan dan het pure noodzakelijke. Niet alleen een functionele applicatie, maar een applicatie die fijn is om te gebruiken.</p>
+            </div>
+          </div>
+          <div class="phil-item">
+            <span class="phil-num" aria-hidden="true">04</span>
+            <div class="phil-body">
+              <h2 class="phil-word">Ant</h2>
+              <p class="phil-text" data-i18n="home.phil.4.text">Mier. Klein, maar bergen werk verzetten.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Featured Topics -->
-    <section class="topics">
-        <div class="container">
-            <h2>Topics We Cover</h2>
-            <div class="topics-grid">
-                <div class="topic-card">
-                    <h3>Low-Code & No-Code</h3>
-                    <p>Exploring modern solutions for rapid application development and digital transformation.</p>
-                </div>
-                <div class="topic-card">
-                    <h3>Productivity Tools</h3>
-                    <p>Insights into automation, task management, and workflow optimization.</p>
-                </div>
-                <div class="topic-card">
-                    <h3>Professional Development</h3>
-                    <p>Coaching perspectives on growth, time management, and career strategies.</p>
-                </div>
+    <!-- De aalscholver als symbool -->
+    <section aria-labelledby="symbol-title">
+      <div class="wrap">
+        <div class="symbol-grid">
+          <figure class="symbol-photo">
+            <div class="symbol-rotator" id="symbol-rotator">
+              <img src="cormorant-pen-perched.png" alt="Pentekening van een aalscholver op een tak, met gespreide vleugels" width="1200" height="800" loading="lazy" class="is-active" data-pose="perched">
+              <img src="cormorant-pen-flying.png" alt="" width="1200" height="800" loading="lazy" data-pose="flying" aria-hidden="true">
+              <img src="cormorant-pen-diving.png" alt="" width="1200" height="800" loading="lazy" data-pose="diving" aria-hidden="true">
+              <img src="cormorant-pen-swimming.png" alt="" width="1200" height="800" loading="lazy" data-pose="swimming" aria-hidden="true">
             </div>
+            <figcaption data-i18n="home.symbol.caption.perched">De aalscholver, in pentekening — op een tak.</figcaption>
+          </figure>
+          <div>
+            <h2 class="symbol-line" id="symbol-title"><span data-i18n="home.symbol.line">Vliegen. Duiken. Zwemmen.</span></h2>
+            <p class="symbol-text" data-i18n="home.symbol.text">De aalscholver — in het Engels cormorant, de vogel uit de naam Procormorant — is multifunctioneel: hij vliegt, duikt en zwemt — zijn poten zijn gewebd. Zo werkt Procormorant ook: breed inzetbaar, van analyse tot oplevering, in verschillende rollen naargelang het project dat vraagt.</p>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2>Stay Connected</h2>
-            <p>Have questions? Want to collaborate? Reach out:</p>
-            <a href="mailto:info@procormorant.be" class="contact-link">info@procormorant.be</a>
-        </div>
-    </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Procormorant. All rights reserved.</p>
-        </div>
-    </footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">
+        <img src="logo-light.svg" alt="" width="44" height="44">
+        procormorant
+      </span>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="cv.html" data-i18n="nav.cv">CV</a>
+        <a href="projects.html" data-i18n="nav.projects">Projecten</a>
+        <a href="services.html" data-i18n="nav.services">Diensten</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <p class="footer-note"><span data-i18n="footer.copy">© 2026 Procormorant. Alle rechten voorbehouden.</span></p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="rotator.js"></script>
+  <script src="animations.js"></script>
 </body>
 </html>
