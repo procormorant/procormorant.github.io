@@ -1,139 +1,202 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Blog Post Title - Procormorant</title>
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../style.css">
-    <link rel="icon" href="../cormorant-logo.svg" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('procormorant-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* geen opslag: standaard licht */ }
+    })();
+  </script>
+  <title data-i18n="meta.title.post001">Getting Started with Low-Code Platforms — Procormorant</title>
+  <meta name="description" content="Een introductie in low-code- en no-code-platformen: ontwikkeling versnellen, technische schuld verminderen en business-teams zelf oplossingen laten bouwen.">
+  <meta property="og:title" content="Getting Started with Low-Code Platforms — Procormorant">
+  <meta property="og:description" content="Een introductie in low-code- en no-code-platformen: ontwikkeling versnellen, technische schuld verminderen en business-teams zelf oplossingen laten bouwen.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.procormorant.be/posts/post-001.html">
+  <meta property="og:image" content="https://www.procormorant.be/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Procormorant — origami-aalscholver">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
-                        <defs>
-                            <style>
-                                .body { fill: #075571; }
-                                .detail { fill: none; stroke: #075571; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-                            </style>
-                        </defs>
-                        <ellipse cx="60" cy="70" rx="16" ry="28" class="body"/>
-                        <path d="M 58 45 Q 55 35 58 25 Q 60 18 65 15" class="detail" stroke-width="5"/>
-                        <ellipse cx="68" cy="12" rx="6" ry="5" class="body"/>
-                        <path d="M 72 12 L 95 10" class="detail" stroke-width="3"/>
-                        <path d="M 72 13 L 93 14" class="detail" stroke-width="2" opacity="0.6"/>
-                        <circle cx="70" cy="10" r="1.5" class="body"/>
-                        <path d="M 55 60 Q 35 55 28 68 Q 25 75 35 80" class="body" opacity="0.85"/>
-                        <path d="M 50 62 Q 38 58 32 68" class="detail" opacity="0.6" stroke-width="1"/>
-                        <path d="M 48 68 Q 36 65 30 73" class="detail" opacity="0.6" stroke-width="1"/>
-                        <path d="M 50 95 L 42 110" class="detail" stroke-width="2.5"/>
-                        <path d="M 55 98 L 50 115" class="detail" stroke-width="2.5"/>
-                        <path d="M 60 98 L 60 116" class="detail" stroke-width="2.5"/>
-                        <line x1="55" y1="96" x2="52" y2="106" class="detail"/>
-                        <line x1="62" y1="97" x2="66" y2="107" class="detail"/>
-                        <path d="M 20 105 Q 60 108 100 105" class="detail" opacity="0.4" stroke-width="2"/>
-                    </svg>
-                    <span class="brand-name">Procormorant</span>
-                </div>
-                <nav class="nav">
-                    <a href="../index.html">Home</a>
-                    <a href="../blog.html">Blog</a>
-                    <a href="../index.html#contact">Contact</a>
-                </nav>
-            </div>
-        </div>
-    </header>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Ga naar de inhoud</a>
 
-    <!-- Article Header -->
-    <div class="article-header">
-        <div class="article">
-            <h1>Getting Started with Low-Code Platforms</h1>
-            <div class="article-meta">
-                <span>Published: March 23, 2026</span> | <span>Category: Low-Code</span>
-            </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo-dark" src="../logo.svg" alt="" width="64" height="64">
+        <img class="brand-logo-light" src="../logo-light.svg" alt="" width="64" height="64">
+        <span class="brand-name">procormorant</span>
+      </a>
+      <nav class="site-nav" aria-label="Hoofdnavigatie">
+        <ul>
+          <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+          <li class="nav-parent">
+            <button type="button" class="nav-parent-btn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.about">Over</button>
+            <ul class="nav-sub">
+              <li><a href="../cv.html" data-i18n="nav.cv">CV</a></li>
+              <li><a href="../services.html" data-i18n="nav.services">Diensten</a></li>
+            </ul>
+          </li>
+          <li><a href="../projects.html" data-i18n="nav.projects">Projecten</a></li>
+          <li><a href="../blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="../contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Taal / Language">
+          <button type="button" data-lang="nl" aria-pressed="true" data-i18n-aria="lang.nl" aria-label="Taal: Nederlands">NL</button>
+          <button type="button" data-lang="en" aria-pressed="false" data-i18n-aria="lang.en" aria-label="Taal: Engels">EN</button>
         </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Donkere modus inschakelen">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="article-head">
+      <div class="wrap">
+        <h1 class="article-title t-nl">Aan de slag met low-code-platformen</h1>
+        <h1 class="article-title t-en">Getting Started with Low-Code Platforms</h1>
+        <p class="article-meta"><span class="post-category">Low-Code</span> <span data-i18n="post.001.meta">Gepubliceerd: 23 maart 2026</span></p>
+      </div>
     </div>
 
-    <!-- Article Content -->
-    <article class="article-content article">
-        <p>
-            Low-code and no-code platforms have emerged as transformative technologies in recent years. They promise to democratize development, reduce time-to-market, and empower business teams to create solutions without deep programming knowledge. But what exactly are they, and how can they fit into your technology strategy?
-        </p>
+    <article class="article-body wrap">
+      <p class="t-nl">Low-code- en no-code-platformen zijn de afgelopen jaren uitgegroeid tot transformerende technologieën. Ze beloven ontwikkeling te democratiseren, de time-to-market te verkorten en business-teams in staat te stellen oplossingen te bouwen zonder diepgaande programmeerkennis. Maar wat zijn ze precies, en hoe passen ze in je technologiestrategie?</p>
+      <p class="t-en">Low-code and no-code platforms have emerged as transformative technologies in recent years. They promise to democratize development, reduce time-to-market, and empower business teams to create solutions without deep programming knowledge. But what exactly are they, and how can they fit into your technology strategy?</p>
 
-        <h2>What is Low-Code?</h2>
-        <p>
-            Low-code platforms provide visual development environments where you can build applications through a combination of drag-and-drop interfaces, pre-built components, and minimal hand-coding. They abstract away much of the complexity of traditional development, allowing faster iterations and deployments.
-        </p>
-        <p>
-            Key characteristics include:
-        </p>
-        <ul>
-            <li>Visual development environments with minimal code required</li>
-            <li>Pre-built templates and reusable components</li>
-            <li>Rapid application development cycles</li>
-            <li>Integration with enterprise systems and APIs</li>
-            <li>Governance and compliance features for enterprises</li>
-        </ul>
+      <h2 class="t-nl">Wat is low-code?</h2>
+      <h2 class="t-en">What is Low-Code?</h2>
+      <p class="t-nl">Low-code-platformen bieden visuele ontwikkelomgevingen waarin je applicaties bouwt met een combinatie van drag-and-drop-interfaces, kant-en-klare componenten en een minimum aan handgeschreven code. Ze nemen veel van de complexiteit van traditionele ontwikkeling weg, waardoor snellere iteraties en opleveringen mogelijk zijn.</p>
+      <p class="t-en">Low-code platforms provide visual development environments where you can build applications through a combination of drag-and-drop interfaces, pre-built components, and minimal hand-coding. They abstract away much of the complexity of traditional development, allowing faster iterations and deployments.</p>
+      <p class="t-nl">Belangrijke kenmerken zijn:</p>
+      <p class="t-en">Key characteristics include:</p>
+      <ul class="t-nl">
+        <li>Visuele ontwikkelomgevingen met een minimum aan code</li>
+        <li>Kant-en-klare sjablonen en herbruikbare componenten</li>
+        <li>Snelle ontwikkelcycli</li>
+        <li>Integratie met bedrijfssystemen en API’s</li>
+        <li>Governance- en compliancefuncties voor ondernemingen</li>
+      </ul>
+      <ul class="t-en">
+        <li>Visual development environments with minimal code required</li>
+        <li>Pre-built templates and reusable components</li>
+        <li>Rapid application development cycles</li>
+        <li>Integration with enterprise systems and APIs</li>
+        <li>Governance and compliance features for enterprises</li>
+      </ul>
 
-        <h2>Benefits for Organizations</h2>
-        <p>
-            Organizations adopting low-code platforms often see significant benefits:
-        </p>
-        <ul>
-            <li><strong>Faster delivery:</strong> Reduced development time from months to weeks</li>
-            <li><strong>Cost savings:</strong> Lower development costs and reduced dependency on specialized talent</li>
-            <li><strong>Increased agility:</strong> Quick pivots and iterations based on business feedback</li>
-            <li><strong>Business empowerment:</strong> Non-technical teams can own application development</li>
-            <li><strong>Technical debt reduction:</strong> Modern architectures with built-in best practices</li>
-        </ul>
+      <h2 class="t-nl">Voordelen voor organisaties</h2>
+      <h2 class="t-en">Benefits for Organizations</h2>
+      <p class="t-nl">Organisaties die low-code-platformen invoeren, zien vaak aanzienlijke voordelen:</p>
+      <p class="t-en">Organizations adopting low-code platforms often see significant benefits:</p>
+      <ul class="t-nl">
+        <li><strong>Snellere oplevering:</strong> ontwikkeltijd van maanden naar weken</li>
+        <li><strong>Kostenbesparing:</strong> lagere ontwikkelkosten en minder afhankelijkheid van schaars talent</li>
+        <li><strong>Meer wendbaarheid:</strong> snel bijsturen en itereren op basis van feedback van de business</li>
+        <li><strong>Business empowerment:</strong> niet-technische teams kunnen zelf applicaties bouwen</li>
+        <li><strong>Minder technische schuld:</strong> moderne architecturen met ingebouwde best practices</li>
+      </ul>
+      <ul class="t-en">
+        <li><strong>Faster delivery:</strong> Reduced development time from months to weeks</li>
+        <li><strong>Cost savings:</strong> Lower development costs and reduced dependency on specialized talent</li>
+        <li><strong>Increased agility:</strong> Quick pivots and iterations based on business feedback</li>
+        <li><strong>Business empowerment:</strong> Non-technical teams can own application development</li>
+        <li><strong>Technical debt reduction:</strong> Modern architectures with built-in best practices</li>
+      </ul>
 
-        <h2>Considerations and Challenges</h2>
-        <p>
-            Despite their benefits, low-code platforms aren't a silver bullet. Consider these challenges:
-        </p>
-        <ul>
-            <li><strong>Vendor lock-in:</strong> Solutions built on proprietary platforms can be difficult to migrate</li>
-            <li><strong>Scalability limitations:</strong> Some platforms struggle with complex, large-scale applications</li>
-            <li><strong>Learning curve:</strong> Teams still need training to use platforms effectively</li>
-            <li><strong>Security and compliance:</strong> Ensure platforms meet your organizational requirements</li>
-            <li><strong>Technical depth:</strong> Complex integrations may still require traditional development</li>
-        </ul>
+      <h2 class="t-nl">Aandachtspunten en uitdagingen</h2>
+      <h2 class="t-en">Considerations and Challenges</h2>
+      <p class="t-nl">Ondanks hun voordelen zijn low-code-platformen geen wondermiddel. Houd rekening met deze uitdagingen:</p>
+      <p class="t-en">Despite their benefits, low-code platforms aren’t a silver bullet. Consider these challenges:</p>
+      <ul class="t-nl">
+        <li><strong>Vendor lock-in:</strong> oplossingen op propriëtaire platformen zijn moeilijk te migreren</li>
+        <li><strong>Beperkingen in schaalbaarheid:</strong> sommige platformen worstelen met complexe, grootschalige applicaties</li>
+        <li><strong>Leercurve:</strong> teams hebben nog steeds opleiding nodig om de platformen goed te gebruiken</li>
+        <li><strong>Beveiliging en compliance:</strong> zorg dat platformen voldoen aan de eisen van je organisatie</li>
+        <li><strong>Technische diepgang:</strong> complexe integraties vragen soms nog traditionele ontwikkeling</li>
+      </ul>
+      <ul class="t-en">
+        <li><strong>Vendor lock-in:</strong> Solutions built on proprietary platforms can be difficult to migrate</li>
+        <li><strong>Scalability limitations:</strong> Some platforms struggle with complex, large-scale applications</li>
+        <li><strong>Learning curve:</strong> Teams still need training to use platforms effectively</li>
+        <li><strong>Security and compliance:</strong> Ensure platforms meet your organizational requirements</li>
+        <li><strong>Technical depth:</strong> Complex integrations may still require traditional development</li>
+      </ul>
 
-        <h2>Getting Started</h2>
-        <p>
-            If you're interested in exploring low-code platforms, here's a practical approach:
-        </p>
-        <ol>
-            <li>Define a clear use case—start with well-scoped projects (forms, workflows, dashboards)</li>
-            <li>Evaluate platforms against your requirements (integration needs, scale, security)</li>
-            <li>Run a proof of concept with a small team</li>
-            <li>Gather feedback and iterate before broader rollout</li>
-            <li>Invest in training and documentation for your organization</li>
-        </ol>
+      <h2 class="t-nl">Aan de slag</h2>
+      <h2 class="t-en">Getting Started</h2>
+      <p class="t-nl">Wil je low-code-platformen verkennen? Zo pak je het praktisch aan:</p>
+      <p class="t-en">If you’re interested in exploring low-code platforms, here’s a practical approach:</p>
+      <ol class="t-nl">
+        <li>Definieer een duidelijke use case — begin met goed afgebakende projecten (formulieren, workflows, dashboards)</li>
+        <li>Evalueer platformen aan de hand van je eisen (integratiebehoeften, schaal, beveiliging)</li>
+        <li>Draai een proof of concept met een klein team</li>
+        <li>Verzamel feedback en itereer vóór een bredere uitrol</li>
+        <li>Investeer in opleiding en documentatie voor je organisatie</li>
+      </ol>
+      <ol class="t-en">
+        <li>Define a clear use case—start with well-scoped projects (forms, workflows, dashboards)</li>
+        <li>Evaluate platforms against your requirements (integration needs, scale, security)</li>
+        <li>Run a proof of concept with a small team</li>
+        <li>Gather feedback and iterate before broader rollout</li>
+        <li>Invest in training and documentation for your organization</li>
+      </ol>
 
-        <h2>Conclusion</h2>
-        <p>
-            Low-code platforms represent a significant shift in how organizations can build software. They're particularly valuable for business-driven applications, rapid prototyping, and situations where time-to-market is critical. However, they work best as part of a balanced technology strategy that includes traditional development for complex, mission-critical systems.
-        </p>
-        <p>
-            The future of software development will likely be a blend of low-code and traditional approaches, with teams choosing the right tool for each specific challenge.
-        </p>
-
-        <div class="article-footer">
-            <a href="../blog.html" class="back-link">← Back to Blog</a>
-        </div>
+      <h2 class="t-nl">Conclusie</h2>
+      <h2 class="t-en">Conclusion</h2>
+      <p class="t-nl">Low-code-platformen betekenen een belangrijke verschuiving in hoe organisaties software kunnen bouwen. Ze zijn bijzonder waardevol voor business-gedreven applicaties, snelle prototyping en situaties waarin time-to-market cruciaal is. Ze werken echter het best als onderdeel van een evenwichtige technologiestrategie die ook traditionele ontwikkeling omvat voor complexe, bedrijfskritische systemen.</p>
+      <p class="t-en">Low-code platforms represent a significant shift in how organizations can build software. They’re particularly valuable for business-driven applications, rapid prototyping, and situations where time-to-market is critical. However, they work best as part of a balanced technology strategy that includes traditional development for complex, mission-critical systems.</p>
+      <p class="t-nl">De toekomst van softwareontwikkeling wordt waarschijnlijk een mix van low-code en traditionele benaderingen, waarbij teams voor elke uitdaging de juiste tool kiezen.</p>
+      <p class="t-en">The future of software development will likely be a blend of low-code and traditional approaches, with teams choosing the right tool for each specific challenge.</p>
     </article>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Procormorant. All rights reserved.</p>
-        </div>
-    </footer>
+    <div class="article-foot">
+      <div class="wrap">
+        <a class="read-more" href="../blog.html" data-i18n="post.back">← Terug naar blog</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">
+        <img src="../logo-light.svg" alt="" width="44" height="44">
+        procormorant
+      </span>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="../index.html" data-i18n="nav.home">Home</a>
+        <a href="../cv.html" data-i18n="nav.cv">CV</a>
+        <a href="../projects.html" data-i18n="nav.projects">Projecten</a>
+        <a href="../services.html" data-i18n="nav.services">Diensten</a>
+        <a href="../blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="../contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <p class="footer-note"><span data-i18n="footer.copy">© 2026 Procormorant. Alle rechten voorbehouden.</span></p>
+    </div>
+  </footer>
+
+  <script src="../i18n.js"></script>
+  <script src="../animations.js"></script>
 </body>
 </html>
